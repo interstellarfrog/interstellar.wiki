@@ -6,9 +6,7 @@ Welcome to the wiki this is where you can find out more about interstellar OS
 
 interstellar OS is an GUI based operating system written fully in Rust for X86 64 Bit computers more commonly know as x86_64 it supports both legacy BIOS systems and modern UEFI systems.
 
-interstellar OS will be built to use most linux kernel system calls to make nearly all apps made for Linux based operating systems (that dont use a GUI) abled to run inside of the OS. 
-
-This makes it so that you dont have to develop your apps solely for interstellar OS or Linux they will run on both, And if support for emulating X11 or some GUI libraries is added then we can also run some GUI programs too.
+interstellar OS will be built to use most linux kernel system calls to make nearly all apps made for Linux based operating systems (that dont use a GUI) abled to run inside of the OS. This makes it so that you dont have to develop your apps solely for interstellar OS or Linux they will run on both, And if support for emulating X11 or some GUI libraries is added then we can also run some GUI programs too.
 
 ## Why?
 
