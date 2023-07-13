@@ -14,6 +14,8 @@ UEFI:
 cargo build --features interstellar_os/UEFI
 ```
 
+Then the resulting .img files will be located in `target/`
+
 The only difference is that UEFI uses conditional compilation using feature flags
  
 ```Rust
