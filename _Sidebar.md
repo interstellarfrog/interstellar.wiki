@@ -1,4 +1,4 @@
-**wiki**
+**Wiki**
 
 * [Home](https://github.com/interstellarfrog/interstellar_os/wiki)
 * [Bootloader](https://github.com/interstellarfrog/interstellar_os/wiki/Bootloader)
