@@ -1,5 +1,3 @@
-# Build Process
-
 The build process is currently really easy its as simple as running
 
 BIOS:
