@@ -1,5 +1,3 @@
-# Bootloader
-
 This is one of the main dependancies of the operating system 
 
 [https://github.com/rust-osdev/bootloader](https://github.com/rust-osdev/bootloader)
