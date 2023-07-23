@@ -12,7 +12,7 @@ UEFI:
 cargo build --features interstellar_os/UEFI / cargo build --release --features interstellar_os/UEFI
 ```
 
-If these seem to long to write every time I have also added some Aliases
+If these seem too long to write every time I have also added some Aliases
 
 BIOS:
 
