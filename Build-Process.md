@@ -39,5 +39,5 @@ The only difference is that UEFI uses conditional compilation using feature flag
 
 ```
 
-Currently the conditional compilation is only used to switch ASLR on for UEFI and off for BIOS
+This is not used for anything important yet
 
