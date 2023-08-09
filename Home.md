@@ -10,5 +10,5 @@ interstellar OS will be built to use most linux kernel system calls to make near
 
 ## Why?
 
-I started at college not long ago and knew nothing about programming after learning basic python I made Liscord a messaging, calling and screen sharing app for a college project (one of my repositories), after this I needed to find something else I could create in my spare time, this lead me to learning Rust and deciding on writing an OS by following the [blog OS](https://os.phil-opp.com/) tutorial. From there I updated the dependencies, changed the configuration of the project and expanded the operating system. I am not writing this because there needs to be another new operating system I am writing this because its fun.
+I started at college not long ago and knew nothing about programming after learning basic python I made Liscord a messaging, calling and screen sharing app for a college project (one of my repositories), after this I needed to find something else I could create in my spare time, this lead me to learning Rust and deciding on writing an OS by following the [blog OS](https://os.phil-opp.com/) tutorial. From there I updated the dependencies, changed the configuration of the project and expanded the operating system.
 
