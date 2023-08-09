@@ -1,18 +1,8 @@
-The build process is currently really easy its as simple as running
+1. interstellar_os is built using the x86_64-unknown-none target to produce a binary that does not rely on any libraries or underlying OS.
+2. The build script of interstellar then fetches the binary location and fetches all of the files out of initrd-files and converts them to a flat file system format and uses the bootloader crate to build the resulting image files.
+3. The image files are moved to the target directory for easier access.
 
-BIOS:
-
-```Rust
-cargo build / cargo build --release
-```
-
-UEFI:
-
-```
-cargo build --features interstellar_os/UEFI / cargo build --release --features interstellar_os/UEFI
-```
-
-If these seem too long to write every time I have also added some Aliases
+Building is currently really easy its as simple as running
 
 BIOS:
 
@@ -27,17 +17,4 @@ cargo bu / cargo bur
 ```
 
 Then the resulting .img files will be located in `target/`
-
-The only difference is that UEFI uses conditional compilation using feature flags
  
-```Rust
-#[cfg(feature = "UEFI")]
-// UEFI code
-
-#[cfg(not(feature = "UEFI"))]
-// Non UEFI code
-
-```
-
-This is not used for anything important yet
-
