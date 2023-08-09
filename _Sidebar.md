@@ -1,7 +1,7 @@
 **Wiki**
 
 * [Home](https://github.com/interstellarfrog/interstellar_os/wiki)
-
+* [Why Rust](https://github.com/interstellarfrog/interstellar_os/wiki/Why-Rust)
 
 **Development**
 
